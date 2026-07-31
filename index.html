@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mi página</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+      transition: background-color 0.3s ease;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: blue;
+}
+  </style>
+</head>
+<body>
+
+  <h1>Hola, soy Raimundo</h1>
+  <button id="colorButton">Cambiar color</button>
+
+  <script>
+    const button = document.getElementById('colorButton');
+    const colors = ['#f4a261', '#2a9d8f', '#e76f51', '#264653', '#e9c46a'];
+
+    button.addEventListener('click', function () {
+      const randomColor = colors[Math.floor(Math.random() * colors.length)];
+      document.body.style.backgroundColor = randomColor;
+    });
+  </script>
+
+</body>
+</html>
